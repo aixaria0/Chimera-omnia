@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "CHIMERA OMNIA",
+      "hasCanvas": false,
+      "bodyTextLen": 994,
+      "bodyTextHash": "6a894fb6db0405c9001b76bf062a970681e06d75fc9939375ca3f06fdc3f2e05",
+      "bodyTextPrefix": "LABORATORY CHIMERA OMNIA Guide lab One console. Five instruments",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "CHIMERA OMNIA",
+      "hasCanvas": false,
+      "bodyTextLen": 994,
+      "bodyTextHash": "6a894fb6db0405c9001b76bf062a970681e06d75fc9939375ca3f06fdc3f2e05",
+      "bodyTextPrefix": "LABORATORY CHIMERA OMNIA Guide lab One console. Five instruments",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text changed (741 -> 994 chars, hash mismatch)"
+  ]
+}

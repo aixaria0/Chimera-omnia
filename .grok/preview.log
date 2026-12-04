@@ -1,0 +1,45 @@
+
+> preview
+> node scripts/with-app-env.mjs vite preview
+
+error when starting preview server:
+Error: Could not resolve entry for router entry: router in /workspace/src
+    at resolveEntry (file:///workspace/node_modules/@tanstack/start-plugin-core/dist/esm/resolve-entries.js:30:45)
+    at resolveStartEntryPlan (file:///workspace/node_modules/@tanstack/start-plugin-core/dist/esm/planning.js:63:25)
+    at getResolvedEntryPlan (file:///workspace/node_modules/@tanstack/start-plugin-core/dist/esm/config-context.js:33:28)
+    at getConfig (file:///workspace/node_modules/@tanstack/start-plugin-core/dist/esm/config-context.js:47:3)
+    at BasicMinimalPluginContext.config (file:///workspace/node_modules/@tanstack/start-plugin-core/dist/esm/vite/plugin.js:55:29)
+    at runConfigHook (file:///workspace/node_modules/vite/dist/node/chunks/node.js:37193:42)
+    at resolveConfig (file:///workspace/node_modules/vite/dist/node/chunks/node.js:36606:17)
+    at async preview (file:///workspace/node_modules/vite/dist/node/chunks/node.js:35791:17)
+    at async CAC.<anonymous> (file:///workspace/node_modules/vite/dist/node/cli.js:807:18)
+
+> preview
+> node scripts/with-app-env.mjs vite preview
+
+
+ ╭────────── [Build Info] ─────────────╮
+ │                                     │
+ │  - Build Directory: .vercel/output  │
+ │  - Date: 11/22/2026, 4:01:09 AM     │
+ │  - Nitro Version: 3.0.260610-beta   │
+ │  - Nitro Preset: vercel             │
+ │                                     │
+ ╰─────────────────────────────────────╯
+
+  ➜  Local:   http://127.0.0.1:8081/
+
+> preview
+> node scripts/with-app-env.mjs vite preview
+
+
+ ╭────────── [Build Info] ─────────────╮
+ │                                     │
+ │  - Build Directory: .vercel/output  │
+ │  - Date: 11/22/2026, 4:11:01 AM     │
+ │  - Nitro Version: 3.0.260610-beta   │
+ │  - Nitro Preset: vercel             │
+ │                                     │
+ ╰─────────────────────────────────────╯
+
+  ➜  Local:   http://127.0.0.1:8081/
