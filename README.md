@@ -1,39 +1,29 @@
 # Chimera-omnia
 
-An experimental CHIMERA web application workspace.
+A five-instrument research console combining quantum-computation demonstrations, classical decoding, a notebook-style companion, a private-note interface, and a resonance listening lab.
 
-## Status and scope
+## Instruments
 
-The retained repository structure includes a Vite client, server components, database migrations, and interface assets.
+- **Companion:** a graph-memory and contextual-notes interface.
+- **Photonic Brain:** an eight-amplitude Grover iteration visualization.
+- **qLDPC Decoder:** a classical decoding simulation.
+- **Quantum Vault:** a browser-local notes interface.
+- **Resonance:** a listening experiment with historical frequency mappings.
 
-Reviewed source baseline: [`75704da07009`](https://github.com/aixaria0/Chimera-omnia/tree/75704da07009dd1ac67c20cec23a7c1147a74b8a). This records the source state before this documentation change.
+The console is implemented in a React/TypeScript web application with a Vite toolchain and server/persistence components. Its quantum views are classical demonstrations rather than hardware measurements; the resonance lab is not a medical application.
 
-## Repository structure
+## Code map
 
 | Path | Role |
 | --- | --- |
-| `src/` | Client application source tree |
-| `server/` | Server component source tree |
-| `migrations/` | Database migration files |
-| `public/` | Public-facing application assets |
-| `scripts/` | Project-maintenance scripts |
-| `package.json`, `package-lock.json` | Package definition and locked dependency graph |
-| `vite.config.ts`, `tsconfig.json` | Application build and TypeScript configuration |
+| `src/routes/` | Five instrument pages and console shell |
+| `src/components/` | Graph, amplitude and tutorial views |
+| `src/lib/` | Instrument and application logic |
+| `server/`, `migrations/` | Server-side and persistence components |
+| `package.json`, `package-lock.json` | Package and dependency manifests |
 
-The root also contains retained project material under `attachments/`, `screenshots/`. Those contents were not evaluated for this overview.
+## Development
 
-## Package-defined script inventory
+Declared package checks include `typecheck`, `lint`, `test` and the `build:dev` build. The standard build also invokes database migration. Review the environment and run checks in an isolated workspace.
 
-The reviewed package declares these script identifiers: `dev`, `build`, `db:migrate`, `build:dev`, `preview`, `preview:restart`, `preview:stop`, `typecheck`, `check:auth`, `test`, `lint`, `format`.
-
-These are existing package metadata, not a runbook or a report of successful execution.
-
-## Verification and limitations
-
-- No GitHub check rollup was present for the reviewed default-branch commit; this is not recorded as a passing verification result.
-- No build, test, application execution, deployment, or scientific validation was performed for this documentation overview.
-- No product, production, or security readiness claim is made by this overview.
-
-## License
-
-No license file was identified in the reviewed repository root. Consult the repository's applicable licensing terms before reuse or redistribution.
+No CI rollup was available at the reviewed source baseline. Consult applicable licensing terms before redistribution.
